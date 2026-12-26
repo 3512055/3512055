@@ -1,11 +1,11 @@
-<!-- 已脱敏版 GitHub Profile README（无真实姓名、学校、公司、QQ邮箱等个人隐私信息） -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+3512055!;LLM+Agent+QA+%26+Evaluation+Engineer;Multimodal+CV+%7C+Security+Testing+%7C+Backend" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Yechen+Guo!;LLM+Agent+QA+%26+Evaluation+Engineer;Multimodal+CV+%7C+Security+Testing+%7C+Backend" alt="Typing SVG" />
   </a>
   <p>
     <img src="https://img.shields.io/badge/FOCUS-LLM%20Agent%20QA%20%7C%20Security%20%7C%20Backend-6366f1?style=for-the-badge" alt="Focus" />
     <img src="https://img.shields.io/badge/STACK-Python%20%7C%20Go%20%7C%20PyTorch%20%7C%20Playwright-0ea5e9?style=for-the-badge" alt="Stack" />
+    <img src="https://img.shields.io/badge/EMAIL-274871786%40qq.com-ef4444?style=for-the-badge" alt="Email" />
   </p>
 </div>
 
@@ -15,7 +15,7 @@
 - 🧪 **LLM Agent QA & Eval**: Experience building end-to-end **MCP (Model Context Protocol)** & **Playwright** Agent evaluation benchmarks, Python verification engines (backoff retry, schema & numerical-tolerance assertions), and execution-trace diagnostics
 - 📄 **Multimodal CV**: Research & engineering on visible-infrared dual-branch gated object detection (**DCMG-Net** with FP16 numerical stabilization)
 - 🛡️ **Security & Networking**: Hands-on background in asset reconnaissance, protocol analysis, CTF challenges, and hybrid static + LLM code auditing
-- 📫 **Contact**: Available via GitHub Issues / Discussions (no personal email exposed)
+- 📫 **Contact**: [274871786@qq.com](mailto:274871786@qq.com)
 
 ---
 
@@ -44,5 +44,5 @@
 ### 📊 GitHub Stats
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=3512055&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3516055&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3512055&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
 </div>
